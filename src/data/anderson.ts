@@ -317,8 +317,8 @@ export const andersonData: AndersonPortfolioData = {
       type: "Product Teardown",
       cardImage: "/assets/case-studies/district-logo.png",
       embedUrl:
-        "https://embed.figma.com/slides/oysBJNXY9SUdr50fWhEhsd/Untitled?node-id=1-252&embed-host=share",
-      link: "https://www.figma.com/slides/oysBJNXY9SUdr50fWhEhsd/Untitled?node-id=1-252",
+        "https://embed.figma.com/deck/oysBJNXY9SUdr50fWhEhsd/District---Product-Case-Study?node-id=1-252&viewport=-100%2C-89%2C0.48&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&embed-host=share",
+      link: "https://www.figma.com/deck/oysBJNXY9SUdr50fWhEhsd/District---Product-Case-Study?node-id=1-252",
     },
   ],
   skills: [
