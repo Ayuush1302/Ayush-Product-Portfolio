@@ -311,6 +311,15 @@ export const andersonData: AndersonPortfolioData = {
         "https://embed.figma.com/slides/Stf1EQQaniSN1oX4wW6qA7/IndMoney---Product-Teardown?node-id=1-196&embed-host=share",
       link: "https://www.figma.com/slides/Stf1EQQaniSN1oX4wW6qA7/IndMoney---Product-Teardown?node-id=1-196",
     },
+    {
+      title: "District by Zomato | Product Teardown",
+      industry: "Going-Out & Dining",
+      type: "Product Teardown",
+      cardImage: "/assets/case-studies/district-logo.png",
+      embedUrl:
+        "https://embed.figma.com/slides/oysBJNXY9SUdr50fWhEhsd/Untitled?node-id=1-252&embed-host=share",
+      link: "https://www.figma.com/slides/oysBJNXY9SUdr50fWhEhsd/Untitled?node-id=1-252",
+    },
   ],
   skills: [
     {
